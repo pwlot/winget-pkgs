@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+PackageIdentifier: Pwlot.ChunkyMonkey
+PackageVersion: 0.8.5
+InstallerType: inno
+Scope: user
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/pwlot/ChunkyMonkey/releases/download/v0.8.5/ChunkyMonkeySetup.exe
+    InstallerSha256: 862AE78C1DB0C72A791B285B40B47F576A61ED2217CEFDAFD4A180A7BBDA6C6B
+    InstallerSwitches:
+      Silent: /VERYSILENT /NORESTART
+      SilentWithProgress: /SILENT /NORESTART
+ManifestType: installer
+ManifestVersion: 1.10.0
